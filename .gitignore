@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Environment (uv rebuilds it from uv.lock)
+.venv/
+
+# Data, results and model weights (too big / not yours to redistribute)
+data/
+outputs/
+models/
+*.npy
+*.zip
+
+# Notebooks
+.ipynb_checkpoints/
+
+# HPC job logs
+*.pbs.e*
+*.pbs.o*
+
+# Editor / OS clutter
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
